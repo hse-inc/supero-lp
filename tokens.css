@@ -1,0 +1,77 @@
+:root {
+  
+  --color-ink: #3a3530;          
+  --color-main: #1d4e89;         
+  --color-main-2: #2f6280;       
+  --color-blue: #447c9d;         
+  --color-accent: #ff9900;       
+  --color-accent-2: #f07a12;     
+  --color-base: #f8ecdc;         
+  --color-pale: #efdcc4;         
+  --color-line: #d8c3a8;         
+  --color-on-dark: #ffffff;      
+  --color-on-dark-line: rgb(255 255 255 / 0.6);
+  --color-error: #c8312b;        
+  --color-shadow: rgb(90 60 30 / 0.18);
+  --color-orange-ink: #bf4608;   
+  --color-yellow: #f2c94c;       
+  --color-paper: #fffaf2;        
+  --color-paper-edge: #e6cfae;   
+  --color-btn: #c24a06;          
+  --color-btn-2: #a93f05;
+  --color-sky: #d6ecf5;          
+  --color-ruler: #f4d56a;        
+  --color-tick: #8a6a3c;         
+
+  
+  --bg-dark: linear-gradient(160deg, var(--color-main) 0%, var(--color-ink) 100%);
+  --bg-accent: linear-gradient(90deg, var(--color-btn) 0%, var(--color-btn-2) 100%);   
+
+  
+  --font-body: "Zen Maru Gothic", "Hiragino Maru Gothic ProN", "Hiragino Sans", system-ui, sans-serif;
+  --font-head: "Zen Maru Gothic", "Hiragino Maru Gothic ProN", "Hiragino Sans", sans-serif;   
+  --font-en: "Fredoka", "Zen Maru Gothic", sans-serif;
+  --font-hand: "Klee One", "Zen Maru Gothic", sans-serif;   
+  
+  --fs-min: 13px;
+  
+  --fs-base: clamp(var(--fs-min), min(2.26dvh, 3.85vw), 15px);
+  --fs-ui: max(var(--fs-min), 13px);   
+  --fs-input: 16px;                     
+  --fw-body: 500;                
+  --ls-body: 0.03em;
+  --lh-body: 1.85;
+  --lh-head: 1.45;
+
+  
+  --col: 480px;                  
+  --header-h: 56px;
+  --gutter: 22px;                
+  
+  --sp-1: 0.45em;                
+  --sp-p: calc(var(--sp-1) * 2); 
+  --sp-h: calc(var(--sp-1) * 3); 
+  --sp-g: calc(var(--sp-1) * 5); 
+  --sp-s: calc(var(--sp-1) * 8); 
+  --pad-y: 1.2em;                
+  
+  --box-py: var(--sp-1);                       
+  --box-px: max(16px, var(--sp-p));            
+  --box-py-l: var(--sp-p);                     
+  --box-px-l: max(16px, var(--sp-h));          
+  --gap-icon: clamp(16px, 1.3em, 24px);        
+  
+  --next-h: 0px;                 
+  --radius-pill: 999px;
+  --radius-s: 6px;
+  --shadow-soft: 0 0 10px 0 var(--color-shadow);
+  --shadow-column: 0 0 24px 0 var(--color-shadow);
+
+  
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --rise: 32px;                  
+  --dur-in: 600ms;
+  --dur-hover: 300ms;
+}
+
+@media (max-height: 600px) { :root { --pad-y: 0.7em; } }
