@@ -23,11 +23,11 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600&family=Klee+One:wght@600&family=Zen+Maru+Gothic:wght@500;700;900&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="tokens.css?v=20261212234028">
-  <link rel="stylesheet" href="base.css?v=20261212234028">
-  <link rel="stylesheet" href="presets/float.css?v=20261212234028">
-  <link rel="stylesheet" href="presets/twinkle.css?v=20261212234028">
-  <link rel="stylesheet" href="style.css?v=20261212234028">
+    <link rel="stylesheet" href="tokens.css?v=20261213004816">
+  <link rel="stylesheet" href="base.css?v=20261213004816">
+  <link rel="stylesheet" href="presets/float.css?v=20261213004816">
+  <link rel="stylesheet" href="presets/twinkle.css?v=20261213004816">
+  <link rel="stylesheet" href="style.css?v=20261213004816">
 </head>
 <body>
   <svg width="0" height="0" class="defs" aria-hidden="true">
@@ -37,12 +37,14 @@
   <div class="stage">
         <aside class="rail rail--left" aria-hidden="true">
       <div class="rail-deco" aria-hidden="true">
-        <div class="rail-photo" style="--x:8%; --y:5%; --w:36%; --rot:-6deg"><img src="assets/ph06.jpg" alt="" loading="lazy" decoding="async"></div>
-        <div class="rail-photo" style="--x:56%; --y:10%; --w:32%; --rot:5deg"><img src="assets/ph01.jpg" alt="" loading="lazy" decoding="async"></div>
-        <div class="rail-photo" style="--x:60%; --y:60%; --w:30%; --rot:-4deg"><img src="assets/ph11.jpg" alt="" loading="lazy" decoding="async"></div>
-        <img class="rail-ill rail-ill--road" src="assets/w-road.webp" alt="" loading="lazy" decoding="async">
-        <div class="rail-dots" style="--x:4%; --y:58%; --w:22%"></div>
-        <div class="rail-ruler" style="--y:36%; --rot:-8deg"></div>
+        <span class="rail-road"></span>
+        <img class="rail-cloud rail-cloud--a" src="assets/k-cloud1.webp" alt="" loading="lazy" decoding="async">
+        <img class="rail-cloud rail-cloud--b" src="assets/k-cloud1.webp" alt="" loading="lazy" decoding="async">
+        <div class="rail-photo" style="--x:6%; --y:4%; --w:34%; --rot:-6deg"><img src="assets/ph06.jpg" alt="" loading="lazy" decoding="async"></div>
+        <div class="rail-photo" style="--x:60%; --y:8%; --w:30%; --rot:5deg"><img src="assets/ph02.jpg" alt="" loading="lazy" decoding="async"></div>
+        <img class="rail-ill rail-ill--hill" src="assets/k-hill.webp" alt="" loading="lazy" decoding="async">
+        <img class="rail-ill rail-ill--bulb" src="assets/w-bulb.webp" alt="" loading="lazy" decoding="async">
+        <div class="rail-dots" style="--x:72%; --y:44%; --w:20%"></div>
       </div>
       <div class="rail-logo">
         <img class="rail-logo__img" src="assets/logo.svg" alt="" width="555" height="195" decoding="async">
@@ -64,44 +66,43 @@
 
         <section class="page page--hero" id="top" data-tone="light" data-label="TOP">
           <h1 class="vh">放課後等デイサービスあろ 児童指導員 採用サイト</h1>
-          <video class="hero__video" src="assets/hero.mp4?v=20261212234028" poster="assets/hero-poster.jpg?v=20261212234028" autoplay muted loop playsinline></video>
+          <video class="hero__video" src="assets/hero.mp4?v=20261213004816" poster="assets/hero-poster.jpg?v=20261213004816" autoplay muted loop playsinline></video>
           <p class="hero__swipe" aria-hidden="true"><span>SWIPE UP</span></p>
         </section>
 
-                <section class="page p1" id="p1" data-tone="light" data-label="STORY">
-          <div class="deco" aria-hidden="true">
-            <span class="scrap scrap--a pf-float"></span>
-            <span class="scrap scrap--b pf-float"></span>
+                <section class="page p1 bg-cream" id="p1" data-tone="light" data-label="STORY">
+          <div class="deco" aria-hidden="true" data-bleed>
+            <svg class="road" data-bleed viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path class="road__e" d="M0,46 L0,100"/><path class="road__y" d="M0,46 L0,100"/><path class="road__l" d="M0,46 L0,100"/><path class="road__s" d="M0,46 L0,100"/><path class="road__c" d="M0,46 L0,100"/></svg>
+            <img class="cloud cloud--a pf-float" src="assets/k-cloud1.webp" alt="" width="300" height="102" decoding="async">
+            <img class="prop p1__flower pf-float" src="assets/k-flower.webp" alt="" width="170" height="160" decoding="async">
+            <img class="prop p1__puzzle pf-float" src="assets/w-puzzle.webp" alt="" width="134" height="134" decoding="async">
             <i class="pf-twinkle tw tw--a"></i>
             <i class="pf-twinkle tw tw--b"></i>
             <i class="pf-twinkle tw tw--c"></i>
           </div>
           <div class="page__inner p1__inner">
             <div class="p1__kv">
-              <img class="p1__climb rv" src="assets/w-girl.webp" alt="" aria-hidden="true" width="358" height="454" decoding="async">
+              <img class="p1__climb pop" src="assets/w-girl.webp" alt="" aria-hidden="true" width="358" height="454" decoding="async">
               <h2 class="p1__ttl" data-brk>
                 <span class="p1__lead rv" data-brk>考えて、挑戦して、<wbr>今日も<span class="tcy">1</span>ミリ。</span>
-                <span class="p1__name rv"><span class="p1__one"><span class="tcy">1</span>ミリ</span><span class="p1__story">成長物語</span></span>
+                <span class="p1__name"><span class="p1__one"><span class="tcy">1</span>ミリ</span><span class="p1__story">成長物語</span></span>
               </h2>
             </div>
-            <figure class="p1__book rv"><img src="assets/w-book.webp" alt="子どもと職員がブロックで遊ぶ様子" width="860" height="602" decoding="async"></figure>
-            <p class="p1__sub rv" data-brk>子どもも、大人も、<wbr>成長の主人公。</p>
-            <p class="p1__tag rv"><span class="ln">放課後等デイサービスあろ</span><span class="ln p1__job">児童指導員採用</span></p>
+            <figure class="p1__book flip"><img src="assets/w-book.webp" alt="子どもと職員がブロックで遊ぶ様子" width="860" height="602" decoding="async"></figure>
+            <p class="p1__sub rv" data-brk>子どもも、大人も、<wbr><span class="mk2">成長の主人公。</span></p>
+            <p class="p1__tag rv" data-on-photo><span class="ln">放課後等デイサービスあろ</span><span class="ln p1__job">児童指導員採用</span></p>
           </div>
         </section>
-
-                <section class="page p2 pg-center" id="p2" data-tone="light" data-label="GROWTH">
-          <div class="deco" aria-hidden="true">
-            <span class="scrap scrap--d pf-float"></span>
-            <img class="prop prop--bulb pf-float" src="assets/w-bulb.webp" alt="" width="179" height="167" decoding="async">
-            <img class="prop prop--puzzle pf-float" src="assets/w-puzzle.webp" alt="" width="134" height="134" decoding="async">
-            <i class="pf-twinkle tw tw--d"></i>
+                <section class="page p2 pg-center bg-sky" id="p2" data-tone="light" data-label="GROWTH">
+          <div class="deco" aria-hidden="true" data-bleed>
+            <svg class="road" data-bleed viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path class="road__e" d="M0,0 L0,88 C0,98 100,92 100,100"/><path class="road__y" d="M0,0 L0,88 C0,98 100,92 100,100"/><path class="road__l" d="M0,0 L0,88 C0,98 100,92 100,100"/><path class="road__s" d="M0,0 L0,88 C0,98 100,92 100,100"/><path class="road__c" d="M0,0 L0,88 C0,98 100,92 100,100"/></svg>
+            <i class="pf-twinkle tw tw--a"></i>
           </div>
           <div class="page__inner">
             <div class="head">
               <p class="page__label en rv" aria-hidden="true">WHAT IS <span class="nb">GROWTH?</span></p>
-              <h2 class="hd rv" data-brk>あなたの考える「成長」って、<wbr>なんですか？</h2>
-              <div class="ruler rv" aria-hidden="true"><span class="ruler__mm"></span></div>
+              <h2 class="hd wipe" data-brk>あなたの考える<wbr><span class="hl">「成長」</span>って、<wbr>なんですか？</h2>
+              <div class="ruler" aria-hidden="true"><span class="ruler__mm"></span></div>
             </div>
             <div class="txt">
               <p class="body"><span class="ln rv">できなかったことが、<wbr><span class="nb">できるようになること？</span></span><span class="ln rv">新しい<wbr>知識や<wbr>技術を<wbr>身につけること？</span></p>
@@ -109,16 +110,19 @@
               <p class="body"><span class="ln rv">子どもが<wbr>新しい<wbr>遊びに<wbr>挑戦することも、</span><span class="ln rv">大人が<wbr>新しい<wbr>仕事に<wbr>挑戦することも。</span></p>
               <p class="body"><span class="ln rv">たとえ<wbr>失敗したとしても、<wbr>そこから<wbr>何かを<wbr>学び、<wbr><span class="nb">次の方法を考える。</span></span></p>
             </div>
-            <div class="p2__ill sp-g rv" aria-hidden="true"><img class="p2__girl pf-float" src="assets/w-climb.webp" alt="" width="586" height="322" decoding="async"><img class="p2__veg" src="assets/w-veg.webp" alt="" width="598" height="241" decoding="async"></div>
+            <figure class="scene scene--hill flip" aria-hidden="true"><img src="assets/k-hill.webp" alt="" width="900" height="601" decoding="async"></figure>
           </div>
         </section>
-
-                <section class="page p3 pg-center" id="p3" data-tone="light" data-label="STORY 1">
-          <div class="deco" aria-hidden="true"><span class="scrap scrap--a pf-float"></span><i class="pf-twinkle tw tw--c"></i></div>
+                <section class="page p3 pg-center bg-lemon" id="p3" data-tone="light" data-label="STORY 1">
+          <div class="deco" aria-hidden="true" data-bleed>
+            <svg class="road" data-bleed viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path class="road__e" d="M100,0 L100,88 C100,98 0,92 0,100"/><path class="road__y" d="M100,0 L100,88 C100,98 0,92 0,100"/><path class="road__l" d="M100,0 L100,88 C100,98 0,92 0,100"/><path class="road__s" d="M100,0 L100,88 C100,98 0,92 0,100"/><path class="road__c" d="M100,0 L100,88 C100,98 0,92 0,100"/></svg>
+            <img class="prop p3__crayon pf-float" src="assets/w-crayon.webp" alt="" width="120" height="193" decoding="async">
+            <i class="pf-twinkle tw tw--d"></i>
+          </div>
           <div class="page__inner">
             <div class="head">
-              <p class="page__label chap rv" aria-hidden="true">第1話</p>
-              <h2 class="hd hd--line rv" data-brk>あなたの1ミリが、<wbr>子どもの1ミリに。</h2>
+              <p class="chap page__label" aria-hidden="true" data-on-photo><span class="chap__no">第1話</span></p>
+              <h2 class="hd wipe" data-brk>あなたの<span class="hl">1ミリ</span>が、<wbr>子どもの<span class="hl">1ミリ</span>に。</h2>
             </div>
             <p class="body"><span class="ln rv">私たちは、<wbr>障がいのある<wbr>子どもたちの<wbr>放課後や<wbr>学校休業日の</span><span class="ln rv">生活・成長を<wbr>支援する<wbr>放課後等デイサービスです。</span></p>
             <div class="note rv">
@@ -133,76 +137,92 @@
               <p class="body"><span class="ln rv"><b class="kw">あなたが<wbr>新しい<wbr>遊びを<wbr>考えることで、<wbr>子どもたちは<wbr>新しいことに<wbr>挑戦できる。</b></span><span class="ln rv">そして、<wbr>子どもたちの<wbr>反応から、<wbr>あなたも<wbr>新しいことを<wbr>学べます。</span></p>
               <p class="body"><span class="ln rv">お互いが、<wbr>お互いの<wbr>成長のきっかけになる<wbr>仕事です。</span></p>
             </div>
+            <figure class="scene flip" aria-hidden="true"><img src="assets/s-play.webp" alt="" width="900" height="588" decoding="async"></figure>
           </div>
         </section>
-
-                <section class="page p4" id="p4" data-tone="light" data-label="STORY 2">
-          <div class="deco deco--desk" aria-hidden="true"><span class="scrap scrap--b pf-float"></span></div>
+                <section class="page p4 bg-leaf" id="p4" data-tone="light" data-label="STORY 2">
+          <div class="deco" aria-hidden="true" data-bleed>
+            <svg class="road" data-bleed viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path class="road__e" d="M0,0 L0,88 C0,98 100,92 100,100"/><path class="road__y" d="M0,0 L0,88 C0,98 100,92 100,100"/><path class="road__l" d="M0,0 L0,88 C0,98 100,92 100,100"/><path class="road__s" d="M0,0 L0,88 C0,98 100,92 100,100"/><path class="road__c" d="M0,0 L0,88 C0,98 100,92 100,100"/></svg>
+            <img class="prop p4__blocks pf-float" src="assets/k-blocks.webp" alt="" width="300" height="205" decoding="async">
+            <i class="pf-twinkle tw tw--a"></i>
+            <i class="pf-twinkle tw tw--b"></i>
+          </div>
           <div class="page__inner">
-            <div class="book rv">
-              <figure class="book__ph"><img src="assets/ph13.jpg" alt="ブロックで遊ぶ子ども" width="1000" height="750" loading="lazy" decoding="async"></figure>
-              <div class="book__page">
-                <p class="page__label chap" aria-hidden="true">第2話</p>
-                <h2 class="hd">失敗、<wbr><span class="nb">大歓迎！</span></h2>
-                <div class="txt">
-                  <p class="body"><span class="ln">挑戦に、<wbr><span class="nb">失敗はつきものです。</span></span></p>
-                  <p class="body"><span class="ln">「あの<wbr>子には、<wbr><span class="nb">こんな教え方が合うかも！」</span></span><span class="ln">そう<wbr>思っても、<wbr>うまくいかないことはあります。</span></p>
-                  <p class="body"><span class="ln">子どもと<wbr>関わる<wbr>仕事に、<wbr>いつも<wbr>同じ正解はありません。</span><span class="ln">だからこそ、<wbr>子どもの<wbr>気持ちや<wbr>安全を<wbr>大切にしながら、<wbr>あなたらしい<wbr>支援に<wbr>挑戦してほしいのです。</span></p>
-                  <p class="body"><span class="ln"><b class="kw">考えて、<wbr>挑戦して、<wbr>失敗して、<wbr><span class="nb">また考える。</span></b></span><span class="ln">その<wbr>繰り返しが、<wbr>あなたの<wbr>成長につながります。</span></p>
-                </div>
-              </div>
+            <div class="head head--left">
+              <p class="chap page__label" aria-hidden="true" data-on-photo><span class="chap__no">第2話</span></p>
+              <h2 class="hd hd--big wipe">失敗、<wbr><span class="nb hl">大歓迎！</span></h2>
             </div>
+            <div class="txt">
+              <p class="body"><span class="ln rv">挑戦に、<wbr><span class="nb">失敗はつきものです。</span></span></p>
+              <p class="body"><span class="ln rv">「あの<wbr>子には、<wbr><span class="nb">こんな教え方が合うかも！」</span></span><span class="ln rv">そう<wbr>思っても、<wbr>うまくいかないことはあります。</span></p>
+              <p class="body"><span class="ln rv">子どもと<wbr>関わる<wbr>仕事に、<wbr>いつも<wbr>同じ正解はありません。</span><span class="ln rv">だからこそ、<wbr>子どもの<wbr>気持ちや<wbr>安全を<wbr>大切にしながら、<wbr>あなたらしい<wbr>支援に<wbr>挑戦してほしいのです。</span></p>
+              <p class="body"><span class="ln rv"><b class="kw mky">考えて、<wbr>挑戦して、<wbr>失敗して、<wbr><span class="nb">また考える。</span></b></span><span class="ln rv">その<wbr>繰り返しが、<wbr>あなたの<wbr>成長につながります。</span></p>
+            </div>
+            <figure class="scene scene--photo flip" aria-hidden="true">
+              <img src="assets/s-laugh.webp" alt="" width="900" height="596" decoding="async">
+              <span class="polaroid"><img src="assets/ph13.jpg" alt="" width="750" height="1000" loading="lazy" decoding="async"></span>
+            </figure>
           </div>
         </section>
-
-                <section class="page p5 pg-center" id="p5" data-tone="light" data-label="STORY 3">
-          <div class="deco" aria-hidden="true"><img class="prop prop--bulb5 pf-float" src="assets/w-bulb.webp" alt="" width="179" height="167" decoding="async"><i class="pf-twinkle tw tw--a"></i><i class="pf-twinkle tw tw--b"></i></div>
+                <section class="page p5 pg-center bg-peach" id="p5" data-tone="light" data-label="STORY 3">
+          <div class="deco" aria-hidden="true" data-bleed>
+            <svg class="road" data-bleed viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path class="road__e" d="M100,0 L100,88 C100,98 0,92 0,100"/><path class="road__y" d="M100,0 L100,88 C100,98 0,92 0,100"/><path class="road__l" d="M100,0 L100,88 C100,98 0,92 0,100"/><path class="road__s" d="M100,0 L100,88 C100,98 0,92 0,100"/><path class="road__c" d="M100,0 L100,88 C100,98 0,92 0,100"/></svg>
+            <img class="prop p5__bulb pf-float" src="assets/w-bulb.webp" alt="" width="179" height="167" decoding="async">
+            <i class="pf-twinkle tw tw--a"></i>
+            <i class="pf-twinkle tw tw--c"></i>
+          </div>
           <div class="page__inner">
             <div class="head">
-              <p class="page__label chap rv" aria-hidden="true">第3話</p>
-              <h2 class="hd rv">アイデアマン集まれ！</h2>
+              <p class="chap page__label" aria-hidden="true" data-on-photo><span class="chap__no">第3話</span></p>
+              <h2 class="hd hd--big wipe"><span class="hl">アイデアマン</span><wbr>集まれ！</h2>
               <p class="sub rv">今のひらめきを、<wbr><span class="nb">未来のきらめきへ。</span></p>
             </div>
             <ul class="stickies pg-row">
-              <li class="sticky sticky--a kw rv"><span class="vh">・</span>工作が<wbr>好き。</li>
-              <li class="sticky sticky--b kw rv"><span class="vh">・</span>ゲームが<wbr>好き。</li>
-              <li class="sticky sticky--c kw rv"><span class="vh">・</span>体を<wbr>動かすことが<wbr>好き。</li>
+              <li class="sticky sticky--a kw slap"><span class="vh">・</span>工作が<wbr>好き。</li>
+              <li class="sticky sticky--b kw slap"><span class="vh">・</span>ゲームが<wbr>好き。</li>
+              <li class="sticky sticky--c kw slap"><span class="vh">・</span>体を<wbr>動かすことが<wbr>好き。</li>
             </ul>
             <div class="txt">
               <p class="body"><span class="ln rv">あなたにとって<wbr>当たり前の<wbr><span class="nb">「好き」</span><wbr>が、</span><span class="ln rv">子どもたちには<wbr>初めての<wbr>体験になるかもしれません。</span></p>
               <p class="body"><span class="ln rv"><span class="nb">「こんな遊びはどうかな？」</span><wbr>というあなたの<wbr>アイデアが、</span><span class="ln rv">子どもたちの<wbr><span class="nb">「やってみたい！」</span><wbr><span class="nb">につながる。</span></span></p>
               <p class="body"><span class="ln rv">あなたの<wbr>アイデアで、<wbr>子どもたちの<wbr>未来の<wbr>可能性を<wbr>広げてみませんか？</span></p>
             </div>
+            <figure class="scene flip" aria-hidden="true"><img src="assets/s-idea.webp" alt="" width="900" height="615" decoding="async"></figure>
           </div>
         </section>
-
-                <section class="page p6 pg-center" id="p6" data-tone="light" data-label="STORY 4">
-          <div class="deco" aria-hidden="true"><img class="prop prop--puzzle6 pf-float" src="assets/w-puzzle.webp" alt="" width="134" height="134" decoding="async"></div>
+                <section class="page p6 pg-center bg-sky" id="p6" data-tone="light" data-label="STORY 4">
+          <div class="deco" aria-hidden="true" data-bleed>
+            <svg class="road" data-bleed viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path class="road__e" d="M0,0 L0,88 C0,98 100,92 100,100"/><path class="road__y" d="M0,0 L0,88 C0,98 100,92 100,100"/><path class="road__l" d="M0,0 L0,88 C0,98 100,92 100,100"/><path class="road__s" d="M0,0 L0,88 C0,98 100,92 100,100"/><path class="road__c" d="M0,0 L0,88 C0,98 100,92 100,100"/></svg>
+            <img class="cloud cloud--c pf-float" src="assets/k-cloud1.webp" alt="" width="300" height="102" decoding="async">
+            <img class="prop p6__puzzle pf-float" src="assets/w-puzzle.webp" alt="" width="134" height="134" decoding="async">
+          </div>
           <div class="page__inner">
             <div class="head">
-              <p class="page__label chap rv" aria-hidden="true">第4話</p>
-              <h2 class="hd rv">アイディアから、<wbr><span class="nb">成長へ。</span></h2>
+              <p class="chap page__label" aria-hidden="true" data-on-photo><span class="chap__no">第4話</span></p>
+              <h2 class="hd wipe">アイディアから、<wbr><span class="nb hl">成長へ。</span></h2>
             </div>
             <p class="theme rv">遊びアイデア：ブロック遊び</p>
             <ol class="flow">
-              <li class="flow__step rv"><span class="flow__k">P</span><span class="flow__t">あなたが<wbr>新しい<wbr><span class="nb">「遊び」</span><wbr>を<wbr>提案して、<wbr><span class="nb">子どもが挑戦。</span></span></li>
-              <li class="flow__ar rv" aria-hidden="true"></li>
-              <li class="flow__step rv"><span class="flow__k">D</span><span class="flow__t">遊んでいる<wbr>様子から、<wbr>手先の<wbr>器用さや<wbr>空間を<wbr>捉える<wbr>力に<wbr>気づく。</span></li>
-              <li class="flow__ar rv" aria-hidden="true"></li>
-              <li class="flow__step rv"><span class="flow__k">C</span><span class="flow__t">今度は、<wbr>その<wbr>得意なことを<wbr>活かせる<wbr>別の<wbr>活動を<wbr>考えてみる。</span></li>
-              <li class="flow__ar rv" aria-hidden="true"></li>
-              <li class="flow__step rv"><span class="flow__k">A</span><span class="flow__t">子どもの<wbr>挑戦から<wbr>職員が<wbr>学び、<wbr>職員の<wbr>学びから<wbr>子どもの<wbr>新しい<wbr>挑戦が<wbr>生まれる。</span></li>
+              <li class="flow__step pop"><span class="flow__k">P</span><span class="flow__t">あなたが<wbr>新しい<wbr><span class="nb">「遊び」</span><wbr>を<wbr>提案して、<wbr><span class="nb">子どもが挑戦。</span></span></li>
+              <li class="flow__step pop"><span class="flow__k">D</span><span class="flow__t">遊んでいる<wbr>様子から、<wbr>手先の<wbr>器用さや<wbr>空間を<wbr>捉える<wbr>力に<wbr>気づく。</span></li>
+              <li class="flow__step pop"><span class="flow__k">C</span><span class="flow__t">今度は、<wbr>その<wbr>得意なことを<wbr>活かせる<wbr>別の<wbr>活動を<wbr>考えてみる。</span></li>
+              <li class="flow__step pop"><span class="flow__k">A</span><span class="flow__t">子どもの<wbr>挑戦から<wbr>職員が<wbr>学び、<wbr>職員の<wbr>学びから<wbr>子どもの<wbr>新しい<wbr>挑戦が<wbr>生まれる。</span></li>
             </ol>
-            <p class="body sp-g"><span class="ln rv">そうやって、<wbr>私たちは<wbr>毎日、<wbr>お互いに<wbr>成長していきます。</span></p>
+            <p class="body p6__close"><span class="ln rv">そうやって、<wbr>私たちは<wbr>毎日、<wbr>お互いに<wbr>成長していきます。</span></p>
+            <figure class="scene flip" aria-hidden="true"><img src="assets/s-road.webp" alt="" width="900" height="600" decoding="async"></figure>
           </div>
         </section>
-
-                <section class="page p7" id="p7" data-tone="light" data-label="STORY 5">
-          <div class="deco" aria-hidden="true"><span class="scrap scrap--d pf-float"></span></div>
+                <section class="page p7 bg-lemon" id="p7" data-tone="light" data-label="STORY 5">
+          <div class="deco" aria-hidden="true" data-bleed>
+            <svg class="road" data-bleed viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path class="road__e" d="M100,0 L100,88 C100,98 0,92 0,100"/><path class="road__y" d="M100,0 L100,88 C100,98 0,92 0,100"/><path class="road__l" d="M100,0 L100,88 C100,98 0,92 0,100"/><path class="road__s" d="M100,0 L100,88 C100,98 0,92 0,100"/><path class="road__c" d="M100,0 L100,88 C100,98 0,92 0,100"/></svg>
+            <i class="pf-twinkle tw tw--a"></i>
+          </div>
           <div class="page__inner">
+            <div class="head head--left">
+              <p class="chap page__label" aria-hidden="true" data-on-photo><span class="chap__no">第5話</span></p>
+              <h2 class="hd wipe" data-brk>実は、<span class="hl">代表だって</span><wbr>成長途中です。</h2>
+            </div>
             <div class="memo rv">
-              <p class="page__label chap" aria-hidden="true">第5話</p>
-              <h2 class="hd" data-brk>実は、代表だって<wbr>成長途中です。</h2>
               <div class="txt">
                 <p class="body"><span class="ln">「今日はもっとこうできたんじゃないか？」</span><span class="ln">福祉業界で<wbr>長年経験を<wbr>積んだ<wbr>代表も、</span><span class="ln">日々の<wbr>支援を<wbr>振り返り、<wbr><span class="nb">反省することがあります。</span></span></p>
                 <p class="body"><span class="ln">経験を<wbr>積んでも、<wbr>考えることに<wbr>終わりはありません。</span></p>
@@ -214,30 +234,41 @@
                 <p class="body"><span class="ln">立場や<wbr>経験に<wbr>関係なく、<wbr>一緒に<wbr>成長していきましょう！</span></p>
               </div>
             </div>
+            <figure class="scene flip" aria-hidden="true"><img src="assets/s-boss.webp" alt="" width="900" height="600" decoding="async"></figure>
           </div>
         </section>
-
-                <section class="page p8 pg-center" id="p8" data-tone="light" data-label="STORY 6">
-          <div class="deco deco--sky" aria-hidden="true"><i class="pf-twinkle tw tw--a"></i><i class="pf-twinkle tw tw--d"></i></div>
+                <section class="page p8 pg-center bg-skyleaf" id="p8" data-tone="light" data-label="STORY 6">
+          <div class="deco" aria-hidden="true" data-bleed>
+            <svg class="road" data-bleed viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path class="road__e" d="M100,0 L100,80 C100,92 60,86 52,100"/><path class="road__y" d="M100,0 L100,80 C100,92 60,86 52,100"/><path class="road__l" d="M100,0 L100,80 C100,92 60,86 52,100"/><path class="road__s" d="M100,0 L100,80 C100,92 60,86 52,100"/><path class="road__c" d="M100,0 L100,80 C100,92 60,86 52,100"/></svg>
+            <img class="cloud cloud--a pf-float" src="assets/k-cloud1.webp" alt="" width="300" height="102" decoding="async">
+            <i class="pf-twinkle tw tw--a"></i>
+            <i class="pf-twinkle tw tw--d"></i>
+          </div>
           <div class="page__inner">
             <div class="head">
-              <p class="page__label chap rv" aria-hidden="true">第6話</p>
-              <h2 class="hd rv" data-brk>履歴書よりも、<wbr>あなたの行動が見たい！</h2>
+              <p class="chap page__label" aria-hidden="true" data-on-photo><span class="chap__no">第6話</span></p>
+              <h2 class="hd wipe" data-brk><span class="hl">履歴書よりも、</span><wbr>あなたの行動が見たい！</h2>
             </div>
             <div class="txt">
               <p class="body"><span class="ln rv">私たちが<wbr>大切にしているのは、<wbr>経験や<wbr>経歴だけでなく、<b class="kw">子どもと<wbr>向き合う姿勢</b>です。</span></p>
-              <p class="body"><span class="ln rv"><b class="kw">応募時の<wbr>履歴書・志望動機は<wbr>不要</b>！</span><span class="ln rv">資格や<wbr>経歴を<wbr>確認した<wbr>上で、<wbr>実際に<wbr>子どもたちと<wbr>関わっていただきます。</span></p>
+              <p class="body"><span class="ln rv"><b class="kw mky">応募時の<wbr>履歴書・志望動機は<wbr>不要</b>！</span><span class="ln rv">資格や<wbr>経歴を<wbr>確認した<wbr>上で、<wbr>実際に<wbr>子どもたちと<wbr>関わっていただきます。</span></p>
             </div>
-            <p class="p8__close rv" data-brk>さあ、あなたの成長物語も<wbr>始めましょう！</p>
-            <img class="p8__road rv" src="assets/w-road.webp" alt="" aria-hidden="true" width="788" height="575" loading="lazy" decoding="async">
+            <p class="p8__close rv" data-brk>さあ、あなたの<wbr>成長物語も<wbr>始めましょう！</p>
+            <figure class="scene flip" aria-hidden="true"><img src="assets/s-door.webp" alt="" width="900" height="600" decoding="async"></figure>
           </div>
         </section>
 
-                <section class="page page--long info" id="company" data-tone="light" data-label="COMPANY">
-          <div class="deco" aria-hidden="true"></div>
+                <section class="page page--long info bg-leaf" id="company" data-tone="light" data-label="COMPANY">
+          <div class="deco" aria-hidden="true" data-bleed>
+            <span class="ruler-band"></span>
+            <span class="polaroid polaroid--info1 pf-float"><img src="assets/ph02.jpg" alt="" width="1000" height="750" loading="lazy" decoding="async"></span>
+            <span class="polaroid polaroid--info2 pf-float"><img src="assets/ph01.jpg" alt="" width="1000" height="750" loading="lazy" decoding="async"></span>
+            <img class="prop info__blocks pf-float" src="assets/k-blocks.webp" alt="" width="300" height="205" loading="lazy" decoding="async">
+            <img class="prop info__flower pf-float" src="assets/k-flower.webp" alt="" width="170" height="160" loading="lazy" decoding="async">
+          </div>
           <div class="page__inner">
             <div class="head">
-              <p class="page__label en" aria-hidden="true">COMPANY</p>
+              <p class="page__label en en--tag" aria-hidden="true" data-on-photo>COMPANY</p>
               <h2 class="page__label hd" aria-hidden="true">会社概要</h2>
             </div>
             <dl class="req card">
@@ -253,11 +284,18 @@
           <span class="page__end" aria-hidden="true"></span>
         </section>
 
-                <section class="page page--long info" id="requirements" data-tone="light" data-label="REQUIREMENTS">
-          <div class="deco" aria-hidden="true"></div>
+                <section class="page page--long info bg-cream" id="requirements" data-tone="light" data-label="REQUIREMENTS">
+          <div class="deco" aria-hidden="true" data-bleed>
+            <span class="ruler-band"></span>
+            <img class="cloud cloud--a pf-float" src="assets/k-cloud1.webp" alt="" width="300" height="102" loading="lazy" decoding="async">
+            <img class="prop info__pond" src="assets/k-pond.webp" alt="" width="340" height="214" loading="lazy" decoding="async">
+            <img class="prop info__crayon pf-float" src="assets/w-crayon.webp" alt="" width="120" height="193" loading="lazy" decoding="async">
+            <img class="prop info__puzzle pf-float" src="assets/w-puzzle.webp" alt="" width="134" height="134" loading="lazy" decoding="async">
+            <img class="prop info__veg" src="assets/w-veg.webp" alt="" width="598" height="241" loading="lazy" decoding="async">
+          </div>
           <div class="page__inner">
             <div class="head">
-              <p class="page__label en" aria-hidden="true">REQUIREMENTS</p>
+              <p class="page__label en en--tag" aria-hidden="true" data-on-photo>REQUIREMENTS</p>
               <h2 class="page__label hd" aria-hidden="true">募集要項</h2>
             </div>
             <dl class="req card">
@@ -276,11 +314,17 @@
           <span class="page__end" aria-hidden="true"></span>
         </section>
 
-                <section class="page page--long info" id="entry" data-tone="light" data-label="ENTRY">
-          <div class="deco" aria-hidden="true"></div>
+                <section class="page page--long info bg-sky" id="entry" data-tone="light" data-label="ENTRY">
+          <div class="deco" aria-hidden="true" data-bleed>
+            <span class="ruler-band"></span>
+            <img class="cloud cloud--a pf-float" src="assets/k-cloud1.webp" alt="" width="300" height="102" loading="lazy" decoding="async">
+            <img class="cloud cloud--b pf-float" src="assets/k-cloud1.webp" alt="" width="300" height="102" loading="lazy" decoding="async">
+            <img class="prop info__climb pf-float" src="assets/w-climb.webp" alt="" width="586" height="322" loading="lazy" decoding="async">
+            <img class="prop info__road" src="assets/w-road.webp" alt="" width="788" height="575" loading="lazy" decoding="async">
+          </div>
           <div class="page__inner">
             <div class="head">
-              <p class="page__label en" aria-hidden="true">ENTRY</p>
+              <p class="page__label en en--tag" aria-hidden="true" data-on-photo>ENTRY</p>
               <h2 class="page__label hd" aria-hidden="true">エントリー</h2>
             </div>
                         <form class="form card" action="#" method="post" data-static>
@@ -325,11 +369,13 @@
 
         <aside class="rail rail--right">
       <div class="rail-deco" aria-hidden="true">
-        <img class="rail-ill rail-ill--climb" src="assets/w-climb.webp" alt="" loading="lazy" decoding="async">
-        <div class="rail-photo" style="--x:8%; --y:70%; --w:34%; --rot:5deg"><img src="assets/ph07.jpg" alt="" loading="lazy" decoding="async"></div>
-        <div class="rail-photo" style="--x:56%; --y:76%; --w:32%; --rot:-5deg"><img src="assets/ph12.jpg" alt="" loading="lazy" decoding="async"></div>
-        <div class="rail-dots" style="--x:72%; --y:30%; --w:22%"></div>
-        <div class="rail-ruler" style="--y:62%; --rot:6deg"></div>
+        <span class="rail-road rail-road--r"></span>
+        <img class="rail-ill rail-ill--climb rail-set rail-set--a" src="assets/w-climb.webp" alt="" loading="lazy" decoding="async">
+        <img class="rail-ill rail-ill--blocks rail-set rail-set--b" src="assets/k-blocks.webp" alt="" loading="lazy" decoding="async">
+        <img class="rail-ill rail-ill--pond rail-set rail-set--c" src="assets/k-pond.webp" alt="" loading="lazy" decoding="async">
+        <div class="rail-photo" style="--x:8%; --y:72%; --w:34%; --rot:5deg"><img src="assets/ph07.jpg" alt="" loading="lazy" decoding="async"></div>
+        <div class="rail-photo" style="--x:58%; --y:78%; --w:30%; --rot:-5deg"><img src="assets/ph12.jpg" alt="" loading="lazy" decoding="async"></div>
+        <img class="rail-ill rail-ill--crayon" src="assets/w-crayon.webp" alt="" loading="lazy" decoding="async">
         <div class="rail-sparks"></div>
       </div>
       <div class="rail-side">
@@ -342,7 +388,7 @@
     </aside>
   </div>
 
-  <script src="swipe.js?v=20261212234028"></script>
-  <script src="site.js?v=20261212234028"></script>
+  <script src="swipe.js?v=20261213004816"></script>
+  <script src="site.js?v=20261213004816"></script>
 </body>
 </html>

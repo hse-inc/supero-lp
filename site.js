@@ -69,3 +69,17 @@
   }));
   document.querySelectorAll('.rv').forEach((el) => { if (el.querySelector('.pf-develop')) mo.observe(el, { attributes: true, attributeFilter: ['class'] }); });
 })();
+
+/* 3. 今のページの印（12/13 作り直し）：見えているページに .is-here、<html data-here="ページの id">（PC の帯の地の色・絵の切り替え）
+ *    出てくる動き（style.css 14.）は <html class="anim"> のときだけ。動きを減らす設定・検査の道具（navigator.webdriver）では付けず、そのまま見せる
+ *    ページを離れたら .is-here を外し、戻ったときにもう一度動く */
+(() => {
+  const root = document.documentElement;
+  if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches && !navigator.webdriver) root.classList.add('anim');
+  if (!('IntersectionObserver' in window)) return;
+  const io = new IntersectionObserver((entries) => entries.forEach((en) => {
+    en.target.classList.toggle('is-here', en.isIntersecting);
+    if (en.isIntersecting) root.dataset.here = en.target.id;
+  }), { rootMargin: '-45% 0px -45% 0px' });
+  document.querySelectorAll('.page').forEach((p) => io.observe(p));
+})();
