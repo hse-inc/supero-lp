@@ -23,11 +23,11 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600&family=Klee+One:wght@600&family=Zen+Maru+Gothic:wght@500;700;900&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="tokens.css?v=20261213004816">
-  <link rel="stylesheet" href="base.css?v=20261213004816">
-  <link rel="stylesheet" href="presets/float.css?v=20261213004816">
-  <link rel="stylesheet" href="presets/twinkle.css?v=20261213004816">
-  <link rel="stylesheet" href="style.css?v=20261213004816">
+    <link rel="stylesheet" href="tokens.css?v=20261213012237">
+  <link rel="stylesheet" href="base.css?v=20261213012237">
+  <link rel="stylesheet" href="presets/float.css?v=20261213012237">
+  <link rel="stylesheet" href="presets/twinkle.css?v=20261213012237">
+  <link rel="stylesheet" href="style.css?v=20261213012237">
 </head>
 <body>
   <svg width="0" height="0" class="defs" aria-hidden="true">
@@ -66,7 +66,7 @@
 
         <section class="page page--hero" id="top" data-tone="light" data-label="TOP">
           <h1 class="vh">放課後等デイサービスあろ 児童指導員 採用サイト</h1>
-          <video class="hero__video" src="assets/hero.mp4?v=20261213004816" poster="assets/hero-poster.jpg?v=20261213004816" autoplay muted loop playsinline></video>
+          <video class="hero__video" src="assets/hero.mp4?v=20261213012237" poster="assets/hero-poster.jpg?v=20261213012237" autoplay muted loop playsinline></video>
           <p class="hero__swipe" aria-hidden="true"><span>SWIPE UP</span></p>
         </section>
 
@@ -85,10 +85,23 @@
               <img class="p1__climb pop" src="assets/w-girl.webp" alt="" aria-hidden="true" width="358" height="454" decoding="async">
               <h2 class="p1__ttl" data-brk>
                 <span class="p1__lead rv" data-brk>考えて、挑戦して、<wbr>今日も<span class="tcy">1</span>ミリ。</span>
-                <span class="p1__name"><span class="p1__one"><span class="tcy">1</span>ミリ</span><span class="p1__story">成長物語</span></span>
+                <span class="p1__name"><span class="p1__one"><span class="tcy">1</span>ミリ</span><span class="p1__story jump">成長物語</span></span>
               </h2>
             </div>
-            <figure class="p1__book flip"><img src="assets/w-book.webp" alt="子どもと職員がブロックで遊ぶ様子" width="860" height="602" decoding="async"></figure>
+            <figure class="p1__book flip"><svg class="book" viewBox="0 0 420 300" role="img" aria-label="子どもと職員がブロックで遊ぶ様子">
+              <defs>
+                <clipPath id="bookPages"><path d="M210 52C164 33 84 29 36 38L34 240C84 231 164 235 210 257Z M210 52C256 33 336 29 384 38L386 240C336 231 256 235 210 257Z"/></clipPath>
+                <linearGradient id="bookGutter" x1="0" x2="1" y1="0" y2="0"><stop offset="0.42" class="book__g0"/><stop offset="0.5" class="book__g1"/><stop offset="0.58" class="book__g0"/></linearGradient>
+              </defs>
+              <path class="book__cover" d="M210 50C160 28 70 22 10 34L6 266C70 255 160 259 210 288C260 259 350 255 414 266L410 34C350 22 260 28 210 50Z"/>
+              <path class="book__stack" d="M210 46C162 25 76 20 18 30L15 258C76 248 162 252 210 278C258 252 344 248 405 258L402 30C344 20 258 25 210 46Z"/>
+              <path class="book__page" d="M210 42C162 21 78 16 24 26L22 252C78 242 162 246 210 270Z"/>
+              <path class="book__page" d="M210 42C258 21 342 16 396 26L398 252C342 242 258 246 210 270Z"/>
+              <image href="assets/book-photo.jpg" x="22" y="26" width="382" height="234" preserveAspectRatio="xMidYMid slice" clip-path="url(#bookPages)"/>
+              <rect x="150" y="20" width="120" height="260" fill="url(#bookGutter)" clip-path="url(#bookPages)"/>
+              <path class="book__line" d="M210 52L210 257"/>
+              <path class="book__ribbon" d="M324 8H372V62L348 48L324 62Z"/>
+            </svg></figure>
             <p class="p1__sub rv" data-brk>子どもも、大人も、<wbr><span class="mk2">成長の主人公。</span></p>
             <p class="p1__tag rv" data-on-photo><span class="ln">放課後等デイサービスあろ</span><span class="ln p1__job">児童指導員採用</span></p>
           </div>
@@ -101,7 +114,7 @@
           <div class="page__inner">
             <div class="head">
               <p class="page__label en rv" aria-hidden="true">WHAT IS <span class="nb">GROWTH?</span></p>
-              <h2 class="hd wipe" data-brk>あなたの考える<wbr><span class="hl">「成長」</span>って、<wbr>なんですか？</h2>
+              <h2 class="hd jump" data-brk>あなたの考える<wbr><span class="hl">「成長」</span>って、<wbr>なんですか？</h2>
               <div class="ruler" aria-hidden="true"><span class="ruler__mm"></span></div>
             </div>
             <div class="txt">
@@ -110,7 +123,7 @@
               <p class="body"><span class="ln rv">子どもが<wbr>新しい<wbr>遊びに<wbr>挑戦することも、</span><span class="ln rv">大人が<wbr>新しい<wbr>仕事に<wbr>挑戦することも。</span></p>
               <p class="body"><span class="ln rv">たとえ<wbr>失敗したとしても、<wbr>そこから<wbr>何かを<wbr>学び、<wbr><span class="nb">次の方法を考える。</span></span></p>
             </div>
-            <figure class="scene scene--hill flip" aria-hidden="true"><img src="assets/k-hill.webp" alt="" width="900" height="601" decoding="async"></figure>
+            <figure class="scene scene--hill zoom" aria-hidden="true"><img src="assets/k-hill.webp" alt="" width="900" height="601" decoding="async"></figure>
           </div>
         </section>
                 <section class="page p3 pg-center bg-lemon" id="p3" data-tone="light" data-label="STORY 1">
@@ -122,7 +135,7 @@
           <div class="page__inner">
             <div class="head">
               <p class="chap page__label" aria-hidden="true" data-on-photo><span class="chap__no">第1話</span></p>
-              <h2 class="hd wipe" data-brk>あなたの<span class="hl">1ミリ</span>が、<wbr>子どもの<span class="hl">1ミリ</span>に。</h2>
+              <h2 class="hd jump" data-brk>あなたの<span class="hl">1ミリ</span>が、<wbr>子どもの<span class="hl">1ミリ</span>に。</h2>
             </div>
             <p class="body"><span class="ln rv">私たちは、<wbr>障がいのある<wbr>子どもたちの<wbr>放課後や<wbr>学校休業日の</span><span class="ln rv">生活・成長を<wbr>支援する<wbr>放課後等デイサービスです。</span></p>
             <div class="note rv">
@@ -137,10 +150,10 @@
               <p class="body"><span class="ln rv"><b class="kw">あなたが<wbr>新しい<wbr>遊びを<wbr>考えることで、<wbr>子どもたちは<wbr>新しいことに<wbr>挑戦できる。</b></span><span class="ln rv">そして、<wbr>子どもたちの<wbr>反応から、<wbr>あなたも<wbr>新しいことを<wbr>学べます。</span></p>
               <p class="body"><span class="ln rv">お互いが、<wbr>お互いの<wbr>成長のきっかけになる<wbr>仕事です。</span></p>
             </div>
-            <figure class="scene flip" aria-hidden="true"><img src="assets/s-play.webp" alt="" width="900" height="588" decoding="async"></figure>
+            <figure class="scene zoom" aria-hidden="true"><img src="assets/s-play.webp" alt="" width="900" height="588" decoding="async"></figure>
           </div>
         </section>
-                <section class="page p4 bg-leaf" id="p4" data-tone="light" data-label="STORY 2">
+                <section class="page p4 pg-center bg-leaf" id="p4" data-tone="light" data-label="STORY 2">
           <div class="deco" aria-hidden="true" data-bleed>
             <svg class="road" data-bleed viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path class="road__e" d="M0,0 L0,88 C0,98 100,92 100,100"/><path class="road__y" d="M0,0 L0,88 C0,98 100,92 100,100"/><path class="road__l" d="M0,0 L0,88 C0,98 100,92 100,100"/><path class="road__s" d="M0,0 L0,88 C0,98 100,92 100,100"/><path class="road__c" d="M0,0 L0,88 C0,98 100,92 100,100"/></svg>
             <img class="prop p4__blocks pf-float" src="assets/k-blocks.webp" alt="" width="300" height="205" decoding="async">
@@ -148,9 +161,9 @@
             <i class="pf-twinkle tw tw--b"></i>
           </div>
           <div class="page__inner">
-            <div class="head head--left">
+            <div class="head">
               <p class="chap page__label" aria-hidden="true" data-on-photo><span class="chap__no">第2話</span></p>
-              <h2 class="hd hd--big wipe">失敗、<wbr><span class="nb hl">大歓迎！</span></h2>
+              <h2 class="hd hd--big jump">失敗、<wbr><span class="nb hl">大歓迎！</span></h2>
             </div>
             <div class="txt">
               <p class="body"><span class="ln rv">挑戦に、<wbr><span class="nb">失敗はつきものです。</span></span></p>
@@ -158,9 +171,9 @@
               <p class="body"><span class="ln rv">子どもと<wbr>関わる<wbr>仕事に、<wbr>いつも<wbr>同じ正解はありません。</span><span class="ln rv">だからこそ、<wbr>子どもの<wbr>気持ちや<wbr>安全を<wbr>大切にしながら、<wbr>あなたらしい<wbr>支援に<wbr>挑戦してほしいのです。</span></p>
               <p class="body"><span class="ln rv"><b class="kw mky">考えて、<wbr>挑戦して、<wbr>失敗して、<wbr><span class="nb">また考える。</span></b></span><span class="ln rv">その<wbr>繰り返しが、<wbr>あなたの<wbr>成長につながります。</span></p>
             </div>
-            <figure class="scene scene--photo flip" aria-hidden="true">
+            <figure class="scene scene--photo zoom" aria-hidden="true">
               <img src="assets/s-laugh.webp" alt="" width="900" height="596" decoding="async">
-              <span class="polaroid"><img src="assets/ph13.jpg" alt="" width="750" height="1000" loading="lazy" decoding="async"></span>
+              <span class="polaroid stick"><img src="assets/ph13.jpg" alt="" width="750" height="1000" loading="lazy" decoding="async"></span>
             </figure>
           </div>
         </section>
@@ -174,7 +187,7 @@
           <div class="page__inner">
             <div class="head">
               <p class="chap page__label" aria-hidden="true" data-on-photo><span class="chap__no">第3話</span></p>
-              <h2 class="hd hd--big wipe"><span class="hl">アイデアマン</span><wbr>集まれ！</h2>
+              <h2 class="hd hd--big jump"><span class="hl">アイデアマン</span><wbr>集まれ！</h2>
               <p class="sub rv">今のひらめきを、<wbr><span class="nb">未来のきらめきへ。</span></p>
             </div>
             <ul class="stickies pg-row">
@@ -187,19 +200,18 @@
               <p class="body"><span class="ln rv"><span class="nb">「こんな遊びはどうかな？」</span><wbr>というあなたの<wbr>アイデアが、</span><span class="ln rv">子どもたちの<wbr><span class="nb">「やってみたい！」</span><wbr><span class="nb">につながる。</span></span></p>
               <p class="body"><span class="ln rv">あなたの<wbr>アイデアで、<wbr>子どもたちの<wbr>未来の<wbr>可能性を<wbr>広げてみませんか？</span></p>
             </div>
-            <figure class="scene flip" aria-hidden="true"><img src="assets/s-idea.webp" alt="" width="900" height="615" decoding="async"></figure>
+            <figure class="scene zoom" aria-hidden="true"><img src="assets/s-idea.webp" alt="" width="900" height="615" decoding="async"></figure>
           </div>
         </section>
                 <section class="page p6 pg-center bg-sky" id="p6" data-tone="light" data-label="STORY 4">
           <div class="deco" aria-hidden="true" data-bleed>
             <svg class="road" data-bleed viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path class="road__e" d="M0,0 L0,88 C0,98 100,92 100,100"/><path class="road__y" d="M0,0 L0,88 C0,98 100,92 100,100"/><path class="road__l" d="M0,0 L0,88 C0,98 100,92 100,100"/><path class="road__s" d="M0,0 L0,88 C0,98 100,92 100,100"/><path class="road__c" d="M0,0 L0,88 C0,98 100,92 100,100"/></svg>
             <img class="cloud cloud--c pf-float" src="assets/k-cloud1.webp" alt="" width="300" height="102" decoding="async">
-            <img class="prop p6__puzzle pf-float" src="assets/w-puzzle.webp" alt="" width="134" height="134" decoding="async">
           </div>
           <div class="page__inner">
             <div class="head">
               <p class="chap page__label" aria-hidden="true" data-on-photo><span class="chap__no">第4話</span></p>
-              <h2 class="hd wipe">アイディアから、<wbr><span class="nb hl">成長へ。</span></h2>
+              <h2 class="hd jump">アイディアから、<wbr><span class="nb hl">成長へ。</span></h2>
             </div>
             <p class="theme rv">遊びアイデア：ブロック遊び</p>
             <ol class="flow">
@@ -209,7 +221,7 @@
               <li class="flow__step pop"><span class="flow__k">A</span><span class="flow__t">子どもの<wbr>挑戦から<wbr>職員が<wbr>学び、<wbr>職員の<wbr>学びから<wbr>子どもの<wbr>新しい<wbr>挑戦が<wbr>生まれる。</span></li>
             </ol>
             <p class="body p6__close"><span class="ln rv">そうやって、<wbr>私たちは<wbr>毎日、<wbr>お互いに<wbr>成長していきます。</span></p>
-            <figure class="scene flip" aria-hidden="true"><img src="assets/s-road.webp" alt="" width="900" height="600" decoding="async"></figure>
+            <figure class="scene zoom" aria-hidden="true"><img src="assets/s-road.webp" alt="" width="900" height="600" decoding="async"></figure>
           </div>
         </section>
                 <section class="page p7 bg-lemon" id="p7" data-tone="light" data-label="STORY 5">
@@ -220,13 +232,13 @@
           <div class="page__inner">
             <div class="head head--left">
               <p class="chap page__label" aria-hidden="true" data-on-photo><span class="chap__no">第5話</span></p>
-              <h2 class="hd wipe" data-brk>実は、<span class="hl">代表だって</span><wbr>成長途中です。</h2>
+              <h2 class="hd jump" data-brk>実は、<span class="hl">代表だって</span><wbr>成長途中です。</h2>
             </div>
-            <div class="memo rv">
-              <div class="txt">
-                <p class="body"><span class="ln">「今日はもっとこうできたんじゃないか？」</span><span class="ln">福祉業界で<wbr>長年経験を<wbr>積んだ<wbr>代表も、</span><span class="ln">日々の<wbr>支援を<wbr>振り返り、<wbr><span class="nb">反省することがあります。</span></span></p>
+            <div class="memo drop">
+              <div class="memo__txt">
+                <p class="body"><span class="ln">「今日は<wbr>もっと<wbr>こう<wbr>できたんじゃないか？」</span><span class="ln">福祉業界で<wbr>長年経験を<wbr>積んだ<wbr>代表も、</span><span class="ln">日々の<wbr>支援を<wbr>振り返り、<wbr><span class="nb">反省することがあります。</span></span></p>
                 <p class="body"><span class="ln">経験を<wbr>積んでも、<wbr>考えることに<wbr>終わりはありません。</span></p>
-                <ul class="list rules kw">
+                <ul class="rules">
                   <li><span class="vh">・</span>挑戦しての<wbr>失敗はOK。<wbr><span class="nb">やらないことはNG。</span></li>
                   <li><span class="vh">・</span>分からないことは<wbr>相談する。</li>
                   <li><span class="vh">・</span>うまくいかなければ、<wbr><span class="nb">次の方法を考える。</span></li>
@@ -234,7 +246,7 @@
                 <p class="body"><span class="ln">立場や<wbr>経験に<wbr>関係なく、<wbr>一緒に<wbr>成長していきましょう！</span></p>
               </div>
             </div>
-            <figure class="scene flip" aria-hidden="true"><img src="assets/s-boss.webp" alt="" width="900" height="600" decoding="async"></figure>
+            <figure class="scene zoom" aria-hidden="true"><img src="assets/s-boss.webp" alt="" width="900" height="600" decoding="async"></figure>
           </div>
         </section>
                 <section class="page p8 pg-center bg-skyleaf" id="p8" data-tone="light" data-label="STORY 6">
@@ -247,14 +259,14 @@
           <div class="page__inner">
             <div class="head">
               <p class="chap page__label" aria-hidden="true" data-on-photo><span class="chap__no">第6話</span></p>
-              <h2 class="hd wipe" data-brk><span class="hl">履歴書よりも、</span><wbr>あなたの行動が見たい！</h2>
+              <h2 class="hd jump" data-brk><span class="hl">履歴書よりも、</span><wbr>あなたの行動が見たい！</h2>
             </div>
             <div class="txt">
               <p class="body"><span class="ln rv">私たちが<wbr>大切にしているのは、<wbr>経験や<wbr>経歴だけでなく、<b class="kw">子どもと<wbr>向き合う姿勢</b>です。</span></p>
               <p class="body"><span class="ln rv"><b class="kw mky">応募時の<wbr>履歴書・志望動機は<wbr>不要</b>！</span><span class="ln rv">資格や<wbr>経歴を<wbr>確認した<wbr>上で、<wbr>実際に<wbr>子どもたちと<wbr>関わっていただきます。</span></p>
             </div>
             <p class="p8__close rv" data-brk>さあ、あなたの<wbr>成長物語も<wbr>始めましょう！</p>
-            <figure class="scene flip" aria-hidden="true"><img src="assets/s-door.webp" alt="" width="900" height="600" decoding="async"></figure>
+            <figure class="scene zoom" aria-hidden="true"><img src="assets/s-door.webp" alt="" width="900" height="600" decoding="async"></figure>
           </div>
         </section>
 
@@ -278,7 +290,7 @@
               <div class="req__row"><dt>TEL<span class="vh">：</span></dt><dd><span class="nb">053-525-9150</span></dd></div>
               <div class="req__row"><dt>設立<span class="vh">：</span></dt><dd><span class="nb">2020年</span>6月<span class="nb">1日</span></dd></div>
               <div class="req__row"><dt>資本金<span class="vh">：</span></dt><dd><span class="nb">500万円</span></dd></div>
-              <div class="req__row"><dt>事業内容<span class="vh">：</span></dt><dd>放課後等デイサービス事業</dd></div>
+              <div class="req__row"><dt>事業内容<span class="vh">：</span></dt><dd>放課後等<wbr>デイサービス<wbr>事業</dd></div>
             </dl>
           </div>
           <span class="page__end" aria-hidden="true"></span>
@@ -302,13 +314,13 @@
               <div class="req__row"><dt>職種<span class="vh">：</span></dt><dd>児童指導員</dd></div>
               <div class="req__row"><dt>仕事内容<span class="vh">：</span></dt><dd><span class="sq">障がいのある<wbr>子どもたちの<wbr>日常生活支援</span><span class="vh">・</span><span class="sq">療育</span><span class="vh">・</span><span class="sq">遊びや<wbr>体験活動の<wbr>企画</span><span class="vh">・</span><span class="sq">送迎など</span></dd></div>
               <div class="req__row"><dt>雇用形態<span class="vh">：</span></dt><dd>正社員 / パート・アルバイト</dd></div>
-              <div class="req__row"><dt>給与<span class="vh">：</span></dt><dd><span class="req__h">正社員</span><span class="ln"><span class="cu nb">月給198,000円～240,000円</span></span><span class="req__h">パート・アルバイト</span><span class="ln"><span class="cu nb">時給1,200円〜</span></span><span class="req__note">固定残業代なし</span><span class="req__note">一律手当含む・昇給あり<wbr>・賞与あり</span></dd></div>
+              <div class="req__row"><dt>給与<span class="vh">：</span></dt><dd><span class="req__h">正社員</span><span class="ln"><span class="cu"><span class="nb">月給198,000円～</span><wbr><span class="nb">240,000円</span></span></span><span class="req__h">パート・アルバイト</span><span class="ln"><span class="cu nb">時給1,200円〜</span></span><span class="req__note">固定残業代なし</span><span class="req__note">一律手当含む・昇給あり<wbr>・賞与あり</span></dd></div>
               <div class="req__row"><dt>試用期間<span class="vh">：</span></dt><dd><span class="nb">1ヶ月</span>・条件変更なし</dd></div>
               <div class="req__row"><dt>勤務地<span class="vh">：</span></dt><dd><span class="nb">静岡県</span><wbr><span class="nb">浜松市中央区</span><wbr><span class="nb">三方原町1791-2</span></dd></div>
               <div class="req__row"><dt>必要な資格・<wbr>経験</dt><dd>未経験OK・経験者優遇</dd></div>
               <div class="req__row"><dt>勤務時間<span class="vh">：</span></dt><dd><span class="ln">シフト制</span><span class="ln">平日<wbr><span class="sm">（早番）</span><wbr><span class="nb">10:00～17:30</span></span><span class="ln">平日 遅番<span class="nb">11:00～18:30</span></span><span class="ln">土曜・祝日  <span class="nb">8:30～16:00</span></span><span class="ln">学校の<wbr>長期休暇時 <span class="nb">8:30～16:30</span></span><span class="ln">残業少なめ</span></dd></div>
               <div class="req__row"><dt>休日休暇<span class="vh">：</span></dt><dd><span class="req__h">正社員</span><span class="sq">完全週休<span class="nb">2日</span>制</span><span class="sq">週休<span class="nb">2日</span>制<wbr><span class="sm">（日曜定休）</span></span><span class="sq"><span class="vh">・</span>GW休暇</span><span class="sq"><span class="vh">・</span>夏季休暇</span><span class="sq"><span class="vh">・</span>冬季休暇</span><span class="sq"><span class="vh">・</span>有給休暇</span><span class="sq"><span class="vh">・</span>特別休暇</span><span class="sq"><span class="vh">・</span>慶弔休暇</span><span class="sq"><span class="vh">・</span>産前産後休暇</span><span class="sq"><span class="vh">・</span>育児休暇</span><span class="req__h">パート・アルバイト</span><span class="sq">シフト制</span></dd></div>
-              <div class="req__row"><dt>福利厚生<span class="vh">：</span></dt><dd><span class="sq"><span class="vh">・</span>社会保険完備</span><span class="req__h">正社員</span><span class="sq"><span class="vh">・</span>昇給あり</span><span class="sq"><span class="vh">・</span>賞与あり</span><span class="sq"><span class="vh">・</span>交通費規定支給</span><span class="sq"><span class="vh">・</span>車通勤OK</span><span class="sq"><span class="vh">・</span>制服貸与</span><span class="sq"><span class="vh">・</span>髪型・髪色自由</span><span class="sq"><span class="vh">・</span>研修制度あり</span><span class="sq"><span class="vh">・</span>資格取得支援制度あり</span><span class="sq"><span class="vh">・</span>産前産後休暇制度あり</span><span class="sq"><span class="vh">・</span>育児休暇制度あり</span><span class="req__h">パート・アルバイト</span><span class="sq"><span class="vh">・</span>趣味や<wbr>得意を<wbr>活かせる</span><span class="sq"><span class="vh">・</span>WワークOK</span></dd></div>
+              <div class="req__row"><dt>福利厚生<span class="vh">：</span></dt><dd><span class="sq"><span class="vh">・</span>社会保険完備</span><span class="req__h">正社員</span><span class="sq"><span class="vh">・</span>昇給あり</span><span class="sq"><span class="vh">・</span>賞与あり</span><span class="sq"><span class="vh">・</span>交通費規定支給</span><span class="sq"><span class="vh">・</span>車通勤OK</span><span class="sq"><span class="vh">・</span>制服貸与</span><span class="sq"><span class="vh">・</span>髪型・髪色自由</span><span class="sq"><span class="vh">・</span>研修制度あり</span><span class="sq"><span class="vh">・</span>資格取得<wbr>支援制度あり</span><span class="sq"><span class="vh">・</span>産前産後<wbr>休暇制度あり</span><span class="sq"><span class="vh">・</span>育児休暇<wbr>制度あり</span><span class="req__h">パート・アルバイト</span><span class="sq"><span class="vh">・</span>趣味や<wbr>得意を<wbr>活かせる</span><span class="sq"><span class="vh">・</span>WワークOK</span></dd></div>
             </dl>
           </div>
           <span class="page__end" aria-hidden="true"></span>
@@ -388,7 +400,7 @@
     </aside>
   </div>
 
-  <script src="swipe.js?v=20261213004816"></script>
-  <script src="site.js?v=20261213004816"></script>
+  <script src="swipe.js?v=20261213012237"></script>
+  <script src="site.js?v=20261213012237"></script>
 </body>
 </html>

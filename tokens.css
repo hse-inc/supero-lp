@@ -26,6 +26,8 @@
   --color-road-edge: #e3ae2f;    
   --color-tape: rgb(255 214 120 / 0.75);   
   --color-sky-note: #cfe8f6;     
+  --color-note-line: #b9d3ea;    
+  --color-note-red: #e58f8f;     
   
   --bg-cream: #fbefd9;
   --bg-sky: #dcedf6;
@@ -45,7 +47,7 @@
   
   --fs-min: 13px;
   
-  --fs-base: clamp(var(--fs-min), min(2.26dvh, 3.85vw), 15px);
+  --fs-base: clamp(var(--fs-min), min(2.45dvh, 4.2vw), 17px);
   --fs-ui: max(var(--fs-min), 13px);   
   --fs-input: 16px;                     
   --fw-body: 500;                

@@ -83,3 +83,23 @@
   }), { rootMargin: '-45% 0px -45% 0px' });
   document.querySelectorAll('.page').forEach((p) => io.observe(p));
 })();
+
+/* 4. 見出しの1字ずつ跳ねる動き（12/13 りょうさん「もっとポップに」）：.jump の中の文字を1字ずつ span.ch に分け、--i に順番を入れる
+ *    <html class="anim"> のときだけ（動きを減らす設定・検査の道具では分けない＝文字はそのまま）。span は inline のままなので改行の位置は変わらない
+ *    縦中横（.tcy）の中は分けない。順番は 22 字で頭打ち（2 秒以内に出そろう） */
+(() => {
+  if (!document.documentElement.classList.contains('anim')) return;
+  document.querySelectorAll('.jump').forEach((el) => {
+    const w = document.createTreeWalker(el, NodeFilter.SHOW_TEXT); const nodes = [];
+    while (w.nextNode()) if (w.currentNode.data.trim() && !w.currentNode.parentElement.closest('.tcy')) nodes.push(w.currentNode);
+    let i = 0;
+    nodes.forEach((n) => {
+      const frag = document.createDocumentFragment();
+      for (const ch of n.data) {
+        if (/\s/.test(ch)) { frag.append(ch); continue; }
+        const s = document.createElement('span'); s.className = 'ch'; s.style.setProperty('--i', Math.min(i++, 22)); s.textContent = ch; frag.append(s);
+      }
+      n.replaceWith(frag);
+    });
+  });
+})();
